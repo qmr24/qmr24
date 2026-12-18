@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Qumair Mohamed</h1>
+<h1 align="center">Hi 👋, I'm Qumair Qwamy</h1>
 
 <h3 align="center">
   Computer Science Undergraduate | Aspiring Software Engineer
